@@ -1,0 +1,152 @@
+.akn-terms-page {
+    --akn-terms-navy: #002868;
+    --akn-terms-muted: #6b7080;
+    --akn-terms-pad: 56px;
+  
+    display: block !important;
+    grid-template-columns: none !important;
+    width: 100%;
+    background: #ffffff;
+    font-family: "Outfit", sans-serif;
+  }
+  
+  .akn-terms-page *,
+  .akn-terms-page *::before,
+  .akn-terms-page *::after {
+    box-sizing: border-box;
+  }
+  
+  .akn-terms-page > section {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+  
+  /* Hero */
+  .akn-terms-hero {
+    background: var(--akn-terms-navy);
+    color: #ffffff;
+    padding: 48px var(--akn-terms-pad) 52px;
+  }
+  
+  .akn-terms-hero-label {
+    margin: 0 0 22px;
+    font-size: 13px;
+    font-weight: 400;
+  }
+  
+  .akn-terms-hero-title {
+    margin: 0 0 34px;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  .akn-terms-hero-text {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 300;
+  }
+  
+  /* Body */
+  .akn-terms-body {
+    padding: 48px var(--akn-terms-pad) 72px;
+    color: var(--akn-terms-muted);
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.45;
+  }
+  
+  .akn-terms-date {
+    margin: 0 0 32px;
+    font-size: 17px;
+    color: var(--akn-terms-muted);
+  }
+  
+  .akn-terms-date strong {
+    font-weight: 600;
+    color: var(--akn-terms-navy);
+  }
+  
+  .akn-terms-block {
+    margin-bottom: 32px;
+  }
+  
+  .akn-terms-block h2 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--akn-terms-navy);
+  }
+  
+  .akn-terms-block p {
+    margin: 0;
+  }
+  
+  .akn-terms-block strong {
+    font-weight: 600;
+  }
+  
+  .akn-terms-block ul {
+    margin: 0;
+    padding: 0 0 0 18px;
+    list-style: none;
+  }
+  
+  .akn-terms-block li {
+    position: relative;
+    padding-left: 12px;
+  }
+  
+  .akn-terms-block li::before {
+    content: "•";
+    position: absolute;
+    left: -4px;
+    top: 0;
+    font-size: 12px;
+  }
+  
+  .akn-terms-block a {
+    color: var(--akn-terms-navy);
+    text-decoration: underline;
+  }
+  
+  .akn-terms-block a:hover {
+    text-decoration: none;
+  }
+  
+  /* Tablet */
+  @media (max-width: 900px) {
+    .akn-terms-page {
+      --akn-terms-pad: 32px;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 640px) {
+    .akn-terms-page {
+      --akn-terms-pad: 20px;
+    }
+  
+    .akn-terms-hero {
+      padding-top: 36px;
+      padding-bottom: 40px;
+    }
+  
+    .akn-terms-hero-title {
+      font-size: 34px;
+      margin-bottom: 24px;
+    }
+  
+    .akn-terms-body {
+      padding-top: 36px;
+      padding-bottom: 56px;
+      font-size: 16px;
+    }
+  
+    .akn-terms-block h2 {
+      font-size: 20px;
+    }
+  }

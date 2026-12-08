@@ -1,0 +1,299 @@
+.akn-about-page {
+  --akn-about-navy: #002868;
+  --akn-about-grey: #f6f6f6;
+  --akn-about-muted: #6b7080;
+  --akn-about-text: #111111;
+  --akn-about-pad: 56px;
+
+  font-family: "Outfit", sans-serif;
+  color: var(--akn-about-text);
+  width: 100%;
+  background: #ffffff;
+
+  /* force a single stacked column, whatever other CSS says */
+  display: block !important;
+  grid-template-columns: none !important;
+  columns: auto !important;
+  float: none !important;
+}
+
+.akn-about-page > section {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  float: none;
+}
+
+.akn-about-page > .akn-about-intro {
+  display: flex;
+}
+
+.akn-about-page *,
+.akn-about-page *::before,
+.akn-about-page *::after {
+  box-sizing: border-box;
+}
+
+/* Shared */
+.akn-about-heading {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--akn-about-navy);
+}
+
+.akn-about-text {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--akn-about-muted);
+  max-width: 900px;
+}
+
+/* Hero */
+.akn-about-hero {
+  background: var(--akn-about-navy);
+  color: #ffffff;
+  padding: 48px var(--akn-about-pad) 56px;
+}
+
+.akn-about-hero-label {
+  margin: 0 0 28px;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.akn-about-hero-title {
+  margin: 0 0 32px;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.akn-about-hero-line {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 32px;
+}
+
+.akn-about-hero-text {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+/* Intro */
+.akn-about-intro {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+  padding: 52px var(--akn-about-pad);
+  background: #ffffff;
+}
+
+.akn-about-intro-img {
+  flex: 0 0 300px;
+  width: 300px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.akn-about-intro-body {
+  flex: 1;
+  max-width: 500px;
+}
+
+.akn-about-intro-body .akn-about-heading {
+  margin-bottom: 16px;
+}
+
+/* Goals */
+.akn-about-goals {
+  background: var(--akn-about-grey);
+  padding: 56px var(--akn-about-pad) 52px;
+}
+
+.akn-about-goals-text {
+  margin: 28px 0 32px;
+  max-width: 1050px;
+  font-size: 18px;
+}
+
+.akn-about-goals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.akn-about-goal-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--akn-about-navy);
+}
+
+.akn-about-goal-text {
+  margin: 0;
+  max-width: 260px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.4;
+  color: #111111;
+}
+
+/* Stronger together */
+.akn-about-together {
+  background: #ffffff;
+  padding: 52px var(--akn-about-pad);
+}
+
+.akn-about-together-text {
+  margin: 28px 0 28px;
+  max-width: 1000px;
+  font-size: 19px;
+}
+
+.akn-about-together-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.akn-about-together-img {
+  display: block;
+  width: 100%;
+  height: 330px;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+/* Trusted by */
+.akn-about-trusted {
+  background: var(--akn-about-grey);
+  padding: 48px var(--akn-about-pad) 56px;
+}
+
+.akn-about-trusted-label {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--akn-about-navy);
+}
+
+.akn-about-trusted-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.akn-about-trusted-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: var(--akn-about-navy);
+}
+
+.akn-about-trusted-name {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.akn-about-trusted-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--akn-about-navy);
+  flex: 0 0 auto;
+}
+
+.akn-about-trusted-place {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .akn-about-page {
+    --akn-about-pad: 32px;
+  }
+
+  .akn-about-goals-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .akn-about-page {
+    --akn-about-pad: 20px;
+  }
+
+  .akn-about-hero {
+    padding-top: 36px;
+    padding-bottom: 40px;
+  }
+
+  .akn-about-hero-title {
+    font-size: 30px;
+  }
+
+  .akn-about-hero-line {
+    column-gap: 16px;
+  }
+
+  .akn-about-heading {
+    font-size: 33px;
+    font-weight: 700;
+  }
+
+  .akn-about-intro {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .akn-about-intro-img {
+    flex: none;
+    width: 100%;
+    height: 240px;
+  }
+
+  .akn-about-together-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .akn-about-together-img {
+    height: 220px;
+  }
+
+  .akn-about-trusted-item {
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .akn-about-trusted-name {
+    font-size: 25px;
+    font-weight: 600;
+  }
+  .akn-about-trusted-place {
+    font-size: 22px;
+  }
+  .akn-about-goal-title {
+    font-size: 25px;
+  }
+  .akn-about-goal-text {
+    font-size: 20px;
+    max-width: 100%;
+    color: var(--akn-about-muted);
+  }
+}

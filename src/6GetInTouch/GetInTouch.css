@@ -1,0 +1,336 @@
+.akn-contact-page {
+    --akn-contact-navy: #002868;
+    --akn-contact-grey: #f4f4f4;
+    --akn-contact-muted: #6b7080;
+    --akn-contact-pad: 56px;
+  
+    display: block !important;
+    grid-template-columns: none !important;
+    width: 100%;
+    background: #ffffff;
+    font-family: "Outfit", sans-serif;
+    color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-page *,
+  .akn-contact-page *::before,
+  .akn-contact-page *::after {
+    box-sizing: border-box;
+  }
+  
+  .akn-contact-page > section {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+  
+  .akn-contact-page a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  .akn-contact-heading {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--akn-contact-navy);
+  }
+  
+  /* Hero */
+  .akn-contact-hero {
+    background: var(--akn-contact-navy);
+    color: #ffffff;
+    padding: 56px var(--akn-contact-pad) 56px;
+  }
+  
+  .akn-contact-hero-title {
+    margin: 0 0 32px;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  .akn-contact-hero-text {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 300;
+  }
+  
+  /* Main */
+  .akn-contact-page > .akn-contact-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: start;
+    padding: 52px var(--akn-contact-pad) 56px;
+  }
+  
+  .akn-contact-info .akn-contact-heading {
+    margin: 4px 0 26px;
+    font-size: 38px;
+  }
+  
+  .akn-contact-label {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--akn-contact-muted);
+  }
+  
+  .akn-contact-value {
+    display: block;
+    margin: 0 0 22px;
+    font-size: 18px;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 1.4;
+    color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-address {
+    max-width: 380px;
+    margin-bottom: 0;
+  }
+  
+  .akn-contact-value a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Form */
+  .akn-contact-form-title {
+    margin: 0 0 12px;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-required {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--akn-contact-muted);
+  }
+  
+  .akn-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 560px;
+  }
+  
+  .akn-contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .akn-contact-field > span {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-field input,
+  .akn-contact-field select,
+  .akn-contact-field textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    background: var(--akn-contact-grey);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-field textarea {
+    min-height: 112px;
+    resize: vertical;
+  }
+  
+  .akn-contact-field input::placeholder,
+  .akn-contact-field textarea::placeholder {
+    color: #8a8f9c;
+  }
+  
+  .akn-contact-field input:focus,
+  .akn-contact-field select:focus,
+  .akn-contact-field textarea:focus {
+    outline: none;
+    border-color: var(--akn-contact-navy);
+    background: #ffffff;
+  }
+  
+  .akn-contact-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.4;
+  }
+  
+  .akn-contact-consent input {
+    margin-top: 3px;
+    accent-color: var(--akn-contact-navy);
+  }
+  
+  .akn-contact-consent a {
+    text-decoration: underline;
+  }
+  
+  .akn-contact-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+  
+  .akn-contact-page .akn-contact-btn {
+    align-self: flex-start;
+    height: 46px;
+    padding: 0 34px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--akn-contact-navy);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .akn-contact-page .akn-contact-btn:hover:not(:disabled) {
+    background: #0a3a86;
+  }
+  
+  .akn-contact-page .akn-contact-btn:focus-visible {
+    outline: 3px solid #45a0f5;
+    outline-offset: 3px;
+  }
+  
+  .akn-contact-page .akn-contact-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+  }
+  
+  .akn-contact-note {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--akn-contact-muted);
+  }
+  
+  .akn-contact-status {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+  }
+  
+  .akn-contact-status:empty {
+    display: none;
+  }
+  
+  .akn-contact-status--success {
+    color: #1a7f3c;
+  }
+  
+  .akn-contact-status--error {
+    color: #b3261e;
+  }
+  
+  .akn-contact-status--sending {
+    color: var(--akn-contact-muted);
+  }
+  
+  /* Steps */
+  .akn-contact-page > .akn-contact-steps {
+    background: var(--akn-contact-grey);
+    padding: 52px var(--akn-contact-pad) 60px;
+  }
+  
+  .akn-contact-steps-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .akn-contact-step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: 300;
+  }
+  
+  /* Tablet */
+  @media (max-width: 900px) {
+    .akn-contact-page {
+      --akn-contact-pad: 32px;
+    }
+  
+    .akn-contact-page > .akn-contact-main {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 640px) {
+    .akn-contact-page {
+      --akn-contact-pad: 20px;
+    }
+  
+    .akn-contact-hero {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+  
+    .akn-contact-hero-title {
+      font-size: 32px;
+      margin-bottom: 24px;
+    }
+  
+    .akn-contact-hero-text {
+      font-size: 16px;
+    }
+  
+    .akn-contact-heading,
+    .akn-contact-info .akn-contact-heading {
+      font-size: 28px;
+    }
+  
+    .akn-contact-page > .akn-contact-main {
+      padding-top: 36px;
+      padding-bottom: 40px;
+    }
+  
+    .akn-contact-page .akn-contact-btn {
+      width: 100%;
+      align-self: stretch;
+    }
+  
+    .akn-contact-steps-list {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .akn-contact-step {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+  
+    .akn-contact-arrow {
+      transform: rotate(90deg);
+    }
+  }

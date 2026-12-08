@@ -1,0 +1,61 @@
+.akn-standard {
+  width: 100%;
+  padding: 90px 56px;
+  background: #ffffff;
+  font-family: "Outfit", sans-serif;
+}
+
+.akn-standard__title {
+  margin-bottom: 36px;
+  color: #0a2a5e;
+  font-size: clamp(30px, 3.2vw, 46px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.akn-standard__text {
+  max-width: 940px;
+  margin-bottom: 40px;
+  color: #6b7280;
+  font-size: clamp(16px, 1.6vw, 22px);
+  line-height: 1.35;
+}
+
+.akn-standard__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 240px;
+  height: 56px;
+  padding: 0 32px;
+  border-radius: 999px;
+  background: #0a2a5e;
+  color: #ffffff;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.akn-standard__btn:hover {
+  background: #123b7d;
+}
+
+@media (max-width: 600px) {
+  .akn-standard {
+    padding: 56px 20px;
+  }
+
+  .akn-standard__title {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .akn-standard__text {
+    margin-bottom: 28px;
+  }
+
+  .akn-standard__btn {
+    width: 100%;
+  }
+}

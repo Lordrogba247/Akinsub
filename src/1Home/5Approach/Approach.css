@@ -1,0 +1,71 @@
+.akn-approach {
+  width: 100%;
+  padding: 72px 56px 80px;
+  background: #f5f5f5;
+  font-family: "Outfit", sans-serif;
+}
+
+.akn-approach__label {
+  margin: 0 0 22px;
+  font-size: 0.8rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.akn-approach__title {
+  margin: 0 0 40px;
+  font-size: clamp(1.9rem, 3.2vw, 3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: #0a2a5e;
+}
+
+.akn-approach__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 28px;
+}
+
+.akn-approach__name {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #0a2a5e;
+}
+
+.akn-approach__text {
+  max-width: 340px;
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .akn-approach {
+    padding: 56px 32px 64px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 860px) {
+  .akn-approach {
+    padding: 48px 20px 56px;
+  }
+
+  .akn-approach__title {
+    margin-bottom: 28px;
+    font-weight: 700;
+  }
+
+  .akn-approach__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .akn-approach__name {
+    font-weight: 700;
+  }
+}
